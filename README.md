@@ -1,5 +1,5 @@
 # Stocks Discord Alerts 
-
+![](https://profile-view-ping.anu723jain.workers.dev/pixel.svg?label=REPO_stocks-discord-alert&tz=Asia/Kolkata)
 I wanted to know when my shares moved enough to matter, without checking each one by hand. This Cloudflare Worker tracks NSE and BSE holdings and messages me on Discord.
 
 ## Features
@@ -33,5 +33,3 @@ Cloudflare Workers, D1 (SQLite), Cron Triggers, Discord slash commands and webho
 
 ## License
 MIT
-
-![](https://profile-view-ping.anu723jain.workers.dev/pixel.svg?label=REPO_stocks-discord-alert&tz=Asia/Kolkata)
